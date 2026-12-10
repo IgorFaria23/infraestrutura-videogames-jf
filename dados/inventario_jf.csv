@@ -1,1 +1,3 @@
-
+id_item,titulo,categoria,data_producao,fabricante_editora,origem_geografica_item,proveniencia_custodia,marcas_apropriacao,arquivo_derivado
+JF-VG-001,Console [Nome do seu Console 1],Console,[Ano aprox ex: 1991],[Marca ex: TecToy / Nintendo],Juiz de Fora - MG,Acervo pessoal do pesquisador,[Descreva: etiqueta traseira intacta / cabo adaptado / desgaste nos botoes],CONS_[ANO]_[Nome]_01_DER.jpg
+JF-VG-002,Console [Nome do seu Console 2],Console,[Ano aprox ex: 1994],[Marca ex: Sony / Gradiente],Juiz de Fora - MG,Acervo pessoal do pesquisador,[Descreva: selo de garantia / marcas de uso],CONS_[ANO]_[Nome]_01_DER.jpg
